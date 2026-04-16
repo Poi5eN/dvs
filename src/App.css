@@ -1,0 +1,882 @@
+/* @import url('https://cdn.syncfusion.com/ej2/material.css'); */
+
+
+::-webkit-scrollbar {
+  /* width: 4px; 
+
+  height: 4px;  */
+  width: 10px; 
+
+  height: 4px; 
+}
+
+.sidebar {
+  box-shadow: rgb(113 122 131 / 11%) 0px 7px 30px 0px;
+}
+.nav-item,
+.navbar {
+  z-index: 10000;
+}
+@media  screen and (max-width:800px) {
+  .sidebar{
+    z-index: 10000000;
+  }
+}
+
+.e-dlg-center-center, .e-quick-popup-wrapper.e-device{
+  z-index: 1000000 !important;
+}
+
+::-webkit-scrollbar {
+  /* width: 4px; */
+  width: 10px;
+  
+}
+::-webkit-scrollbar-thumb {
+  background-color: rgb(216, 216, 216);
+  border-radius: 40px;
+  cursor: pointer;
+}
+::-webkit-scrollbar-track {
+  background-color: transparent;
+} 
+
+/* color-picker style  */
+
+ #preview {
+  background: transparent
+    url('https://ej2.syncfusion.com/react/demos/src/color-picker/images/pen.png')
+    no-repeat;
+  display: inline-block;
+  height: 80px;
+  margin: 10px 0;
+  min-width: 300px;
+  max-width: 600px;
+  background-color: #008000;
+}
+
+.e-input-group:not(.e-float-icon-left), .e-input-group.e-success:not(.e-float-icon-left), .e-input-group.e-warning:not(.e-float-icon-left), .e-input-group.e-error:not(.e-float-icon-left), .e-input-group.e-control-wrapper:not(.e-float-icon-left), .e-input-group.e-control-wrapper.e-success:not(.e-float-icon-left), .e-input-group.e-control-wrapper.e-warning:not(.e-float-icon-left), .e-input-group.e-control-wrapper.e-error:not(.e-float-icon-left){
+  border: none;
+}
+
+
+
+
+.transition-height {
+  transition: height 2s ease-out;
+  /* background-color: aquamarine; */
+  overflow: hidden;
+}
+
+
+
+/* Add these styles to your CSS file (e.g., index.css or App.css) */
+.row-unpaid {
+  background-color: #eb4962 !important; /* Light red */
+}
+
+.row-paid {
+  background-color: #01f315 !important; /* Light green */
+}
+
+.row-partial {
+  background-color: #69aad8 !important; /* Light blue */
+}
+
+/* If you need to override the selected row color, add this as well */
+.MuiDataGrid-row.Mui-selected.row-unpaid {
+    background-color: #ffcdd2 !important;
+}
+
+.MuiDataGrid-row.Mui-selected.row-paid {
+    background-color: #01f315 !important;
+}
+
+.MuiDataGrid-row.Mui-selected.row-partial {
+    background-color: #bbdefb !important;
+}
+
+
+
+.bg-green-200 {
+  background-color: #c6f6d5; /* Light green */
+}
+
+.bg-red-200 {
+  background-color: #f9d4d4; /* Light red */
+}
+
+.bg-yellow-200 {
+  background-color: #fef08a; /* Light yellow */
+}
+
+/* date picker start */
+
+.form-group {
+  position: relative;
+  margin-bottom: 0.4rem;
+}
+
+.labelPicker {
+  position: absolute;
+  background-color: white;
+  top: -7px !important;
+  /* padding: 5px 3px !important; */
+  padding: 5px 3px !important;
+  line-height: 3px;
+  left: 12px;
+  font-size: 9px !important;
+  font-weight: bolder !important;
+  /* margin-bottom: 0px !important; */
+}
+
+.lable {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  font-size: 11px;
+  font-weight: 500 !important;
+  /* border-radius: 15px; */
+  display: inline-block;
+  max-width: 80%;
+  margin-left: 6px;
+  /* color: #4f90d6; */
+}
+.truncate {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+
+
+
+.slider {
+  height: auto;
+  position: relative;
+  width: 100%;
+
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+.slide-track {
+  width: calc(250px * 20);
+  display: flex;
+  animation: scroll 20s linear infinite;
+  justify-content: space-between;
+}
+
+.slide-track2 {
+  width: calc(250px * 15);
+  display: flex;
+  animation: scroll2 15s linear infinite;
+  justify-content: space-between;
+}
+
+.slide {
+  width: 250px;
+  height: 250px;
+
+  display: grid;
+  place-items: center;
+  transition:0.5s;
+  cursor:pointer;
+}
+.slide:hover{
+  transform:scale(0.8)
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0px);
+  }
+  100% {
+    transform: translateX(calc(-150px * 10));
+  }
+}
+
+@keyframes scroll2 {
+  0% {
+    transform: translateX(0px);
+  }
+  100% {
+    transform: translateX(calc(-150px * 5));
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .slide-track {
+    width: calc(80px * 20);
+  }
+
+  .slide-track2 {
+    width: calc(80px * 15);
+  }
+
+  .slide {
+    width: 80px;
+  }
+
+  @keyframes scroll {
+    0% {
+      transform: translateX(0px);
+    }
+    100% {
+      transform: translateX(calc(-80px * 10));
+    }
+  }
+
+  @keyframes scroll2 {
+    0% {
+      transform: translateX(0px);
+    }
+    100% {
+      transform: translateX(calc(-80px * 5));
+    }
+  }
+}
+/* 
+.p-multiselect-item {
+  padding: 10px;
+  background-color: #69aad8;
+  color: white;
+  margin: 1px;
+}
+.p-multiselect-checkbox .p-multiselect-select-all{
+  margin-right: 5px;
+}
+.multiselect {
+  padding: 10px;
+  background: aquamarine;
+
+}
+.p-multiselect-header{
+  padding: 10px;
+  background: cadetblue;
+  gap: 5px;
+
+} */
+
+
+/* 
+.p-multiselect-filter-container .p-inputtext {
+  
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+  width: 100%;
+  transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+.multiselect .p-multiselect {
+  border: 1px solid #ced4da; 
+  border-radius: 6px; 
+  background-color: #ffffff; 
+  transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out; 
+  width: 100%;
+  min-height: 40px;
+  display: flex;
+  align-items: center;
+}
+
+
+.multiselect .p-multiselect.p-focus {
+  border-color: #80bdff; 
+  box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25); 
+}
+
+
+.multiselect .p-multiselect-label {
+  padding: 0.6rem 0.8rem; 
+  color: #ffffff; 
+}
+
+
+.p-placeholder {
+  color: #6c757d; 
+}
+
+
+.multiselect .p-multiselect-trigger {
+  color: #6c757d; 
+}
+
+.p-multiselect-panel {
+  border: 1px solid #dee2e6;
+  border-radius: 6px; 
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  background-color: #ffffff;
+}
+
+
+.p-multiselect-filter-container .p-inputtext:focus {
+  border-color: #80bdff;
+  box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+.p-multiselect-filter-icon {
+ margin-left: -25px; 
+ color:#6c757d;
+}
+
+
+.p-multiselect-select-all {
+  margin-right: 0.5rem; 
+}
+
+
+.p-multiselect-item .p-checkbox {
+ 
+}
+
+
+.p-multiselect-item:not(.p-highlight):hover {
+  background-color: #e9ecef; 
+  color: #1d2124; 
+}
+
+
+
+.p-multiselect-item.p-highlight {
+  background-color: #56a1f1;
+  color: #ffffff;
+  font-weight: 500;
+  font-size: 10px;
+}
+.p-multiselect-item {
+  padding: 5px 6px;
+  margin: 0;
+  color: #495057;
+  background-color: transparent;
+  border-radius: 0;
+  transition: background-color 0.2s ease-in-out;
+  cursor: pointer;
+  display: flex
+;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 10px;
+}
+
+.multiselect {
+  background-color: #56a1f1;
+  width: 270px;
+  color: white;
+} 
+
+.p-multiselect-header {
+  padding: 0rem 9px;
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #dee2e6;
+  display: flex
+;
+  align-items: center;
+
+}
+
+.p-multiselect-label  .multiselect .p-multiselect-label-container{
+
+width: 270px;
+}
+
+
+.p-checkbox .p-checkbox-box {
+  border: 1px solid #adb5bd;
+  border-radius: 4px;
+  transition: background-color 0.2s, border-color 0.2s, box-shadow 0.2s;
+}
+
+
+.p-checkbox .p-checkbox-box.p-highlight {
+  border-color: #007bff;
+  background: #007bff;
+}
+
+
+.p-checkbox .p-checkbox-box.p-highlight .p-checkbox-icon {
+  color: #ffffff;
+}
+
+
+.multiselect.required-fields .p-multiselect {
+  border-left: 3px solid #dc3545; 
+
+}
+
+
+.p-multiselect-token {
+  padding: 0.25rem 0.5rem;
+  background-color: #e9ecef; 
+  color: #495057;
+  border-radius: 4px;
+  margin: 2px;
+}
+
+.p-multiselect-token .p-multiselect-token-icon {
+  margin-left: 0.5rem; 
+  cursor: pointer;
+}
+.p-multiselect-token .p-multiselect-token-icon:hover {
+  color: #dc3545; 
+}
+
+.p-multiselect-close {
+  color: #6c757d;
+  transition: color 0.2s;
+}
+.p-multiselect-close:hover {
+   color: #343a40;
+}
+.p-multiselect-items-wrapper{
+  max-height: 180px;
+} 
+  */
+
+  .p-multiselect-items-wrapper{
+    /* max-height: 180px; */
+    /* background-color: #000000; */
+   
+  } 
+  .p-multiselect-items-wrapper ul li {
+  
+    background-color: #e2d9d9;
+    /* color: white; */
+    margin: 1px;
+    
+    
+  } 
+  .p-multiselect-items-wrapper ul li div span{
+  
+    /* background-color: #4d1111; */
+    margin-left: 10px;
+    /* color: white; */
+    margin: 1px;
+    
+    
+  } 
+  .p-multiselect-filter svg{
+    margin-bottom: "10px";
+  }
+  .p-multiselect-filter-container svg{
+    margin-bottom: 200px;
+
+  }
+  svg.p-icon {
+ 
+    /* visibility: hidden; */
+}
+
+/* custom.css */
+.p-multiselect {
+  height: 26px;
+  /* border: 2px solid #4CAF50;  */
+  /* border-radius: 10px;     */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.p-multiselect .p-multiselect-label-container {
+  background-color: #f0f0f0;
+  /* Change background color of the label container */
+}
+
+.p-multiselect .p-multiselect-label {
+  font-size: 10px !important;
+  padding: 0px 0px 0px 12px !important;
+  background: #fff !important;
+}
+
+.p-multiselect .p-multiselect-items .p-multiselect-item {
+  font-size: 16px;
+  /* Change font size of the items */
+  color: #333;
+  /* Change font color of the items */
+}
+
+.p-multiselect .p-multiselect-items .p-multiselect-item.p-highlight {
+  background-color: #e0e0e0;
+  /* Change background color of the selected item */
+}
+
+.p-multiselect .p-multiselect-token {
+  background-color: #4caf50;
+  /* Change background color of the tokens */
+  color: #fff;
+  /* Change text color of the tokens */
+}
+
+.p-multiselect .p-multiselect-token-icon {
+  color: #fff;
+  /* Change color of the token icons */
+}
+
+.p-multiselect-item {
+  align-items: center;
+  padding: 5px 10px;
+  background: aliceblue;
+}
+
+/* .p-checkbox .p-checkbox-box {
+  width: 15px !important;
+  height: 15px !important;
+  border-radius: 1px !important;
+} */
+
+.p-multiselect-item {
+  align-items: center;
+  padding: 5px 10px;
+}
+
+.p-multiselect-panel .p-multiselect-items .p-multiselect-item .p-checkbox {
+  align-items: center;
+  /* width: 196px !important; */
+  margin-right: 10px;
+}
+
+.p-multiselect-items span {
+  font-size: 12px !important;
+}
+
+
+.p-multiselect-panel {
+  width: 200px;
+}
+
+/* .p-multiselect-header{display:none !important;} */
+
+.p-multiselect-panel .p-multiselect-header {
+  padding: 0.5rem 0.35rem;
+  background: #e2d9d9;
+}
+
+.p-multiselect-panel .p-multiselect-header .p-checkbox {
+  align-items: center !important;
+}
+
+.multiselect-container {
+  margin: 10px;
+}
+
+.multiselect {
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.multiselect .p-multiselect-label {
+  color: #333;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.multiselect .p-multiselect-panel {
+  background-color: #f5f5f5;
+}
+
+
+
+.p-multiselect-close {
+  display: none;
+}
+
+.p-multiselect-panel .p-multiselect-header .p-checkbox {
+  margin-right: 0.5rem;
+  margin-left: 6px;
+}
+
+.multiselect .p-multiselect-label {
+  color: #051c68 !important;
+  font-size: 12px !important;
+}
+
+
+
+.multiselect-container {
+  margin: 10px;
+}
+
+
+.multiselect .p-multiselect-label {
+  color: #333;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.multiselect .p-multiselect-panel {
+  background-color: #f5f5f5;
+}
+
+.labelPicker label .truncate{
+  color: #1e4c82;
+  font-size: 13px;
+  font-weight: normal;
+  position: absolute;
+  pointer-events: none;
+  left: 15px;
+  top: 2px;
+  padding: 0 5px;
+  background: #fff;
+  transition: 0.2s ease all;
+  line-height: normal;
+}
+.custom-calendar.p-calendar .p-inputtext {
+  /* --- SET YOUR DESIRED DIMENSIONS --- */
+  height: 24px;         /* Your desired height */
+  /* width: 130px;        */
+
+  /* --- VERTICAL ALIGNMENT & FONT --- */
+  /* Adjust padding to vertically center text inside the input */
+  /* Use box-sizing to include padding and border in the element's total width and height */
+  box-sizing: border-box;
+  padding-top: 0.3rem;    /* Adjust as needed */
+  padding-bottom: 0.3rem; /* Adjust as needed */
+  padding-left: 0.5rem;   /* Example left padding */
+  padding-right: 0.5rem;  /* Example right padding */
+  /* font-size: 0.9rem; */ /* Optional: Adjust font size */
+
+  /* --- BORDERS & OUTLINE --- */
+  /* You can customize the default input border here if needed */
+  /* border: 1px solid #ced4da; */ /* Example: Default PrimeNG border color */
+  /* border-right: none; */      /* Often useful to remove border between input and button */
+
+  /* Control focus outline/border */
+  /* The default PrimeNG focus uses box-shadow, but you can override */
+  /* &:focus { */
+    /* border-color: #792b2b; */ /* Example: Change border color on focus */
+    /* box-shadow: 0 0 0 0.1rem rgba(121, 43, 43, 0.3); */ /* Example: Custom focus shadow */
+  /* } */
+}
+
+/* --- 2. Calendar Icon Button Styling --- */
+.custom-calendar.p-calendar .p-datepicker-trigger.p-button { /* Be specific */
+  /* --- SET YOUR DESIRED DIMENSIONS --- */
+  height: 23px; /* --- MATCH THE INPUT HEIGHT for alignment --- */
+  width: 30px;  /* --- SET BUTTON WIDTH --- */
+  box-sizing: border-box; /* Include padding/border in height/width */
+
+  /* --- COLORS & BORDER --- */
+  background-color: #10598d; /* Your desired background color */
+  border: 1px solid #10598d;  /* Set border color and style */
+  /* border-left: none; */    /* Optional: remove left border if input has right border */
+  color: white;              /* Set icon color */
+
+  /* --- POSITIONING & SHAPE --- */
+  /* Defaults are usually fine, but you can adjust if needed */
+  /* border-radius: 0; */ /* Remove default button rounding if desired */
+  /* Align button vertically if needed (usually automatic) */
+  /* vertical-align: top; */
+}
+
+
+.custom-calendar.p-calendar .p-datepicker-trigger.p-button:not(:disabled):focus {
+  /* Use box-shadow for the focus outline effect */
+  box-shadow: 0 0 0 0.2rem rgba(121, 43, 43, 0.5); /* Example focus ring */
+  border-color: #792b2b; /* Keep border color consistent or change if needed */
+  /* Remove default browser outline if using box-shadow */
+  outline: none;
+}
+
+/* --- 5. Icon Inside Button (Optional Size Adjustment) --- */
+.custom-calendar.p-calendar .p-datepicker-trigger.p-button .p-button-icon {
+   font-size: 1rem; 
+   line-height: 1; 
+}
+
+/* Target the panel with your custom class */
+.custom-multiselect-panel .p-multiselect-items .p-multiselect-item {
+  /* Style the container of each item (checkbox + label) if needed */
+  /* Example: Add some padding */
+   padding: 0.5rem 0.8rem;
+   background-color:#e2d9d9;
+}
+
+/* Target the checkbox visual representation (the box) */
+.custom-multiselect-panel .p-multiselect-item .p-checkbox .p-checkbox-box {
+  border: 2px solid #007bff; /* Example: Blue border */
+  background-color: #e7f3ff; /* Example: Light blue background for unchecked */
+  transition: background-color 0.2s, border-color 0.2s; /* Smooth transition */
+}
+
+/* Target the checkbox box when the item is selected (highlighted) */
+/* .p-highlight is added to the .p-multiselect-item when selected */
+.custom-multiselect-panel .p-multiselect-item.p-highlight .p-checkbox .p-checkbox-box {
+  background-color: #0056b3; /* Example: Darker blue background for checked */
+  border-color: #003f80; /* Example: Darker blue border for checked */
+}
+
+/* Target the checkmark icon inside the checkbox (when checked) */
+.custom-multiselect-panel .p-multiselect-item.p-highlight .p-checkbox .p-checkbox-box .p-checkbox-icon {
+  color: white; /* Example: White checkmark */
+}
+
+/* Target the text label (span) next to the checkbox */
+.custom-multiselect-panel .p-multiselect-item span {
+  /* Be careful, this might target other spans if present in itemTemplate */
+  /* Use a more specific selector if needed based on your itemTemplate */
+  color: #6b1414; /* Example: Dark grey text */
+  margin-left: 0.5rem; /* Add some space between checkbox and text */
+  /* background-color: yellow; */ /* Example: If you wanted label background */
+}
+
+
+
+/* Optional: Style on hover */
+.custom-multiselect-panel .p-multiselect-item:not(.p-highlight):hover .p-checkbox .p-checkbox-box {
+    background-color: #d0e7ff; /* Slightly different background on hover */
+    border-color: #0056b3;
+}
+.custom-multiselect-panel .p-multiselect-item:not(.p-highlight):hover {
+    background-color: #f8f9fa; /* Subtle background for the whole item on hover */
+}
+
+
+
+
+/* Base bullet styles */
+.swiper-pagination-bullet {
+  @apply bg-blue-500 w-2 h-2 rounded-full transition-colors;
+}
+
+/* Active bullet styles */
+.swiper-pagination-bullet-active {
+  @apply !bg-blue-600; /* !important for override */
+}
+
+/* Dynamic bullets (next/prev) - optional, if you want different styles */
+.swiper-pagination-bullet-active-next,
+.swiper-pagination-bullet-active-prev {
+  @apply bg-blue-400 opacity-50; /* Or whatever style you want */
+}
+
+
+
+
+
+/* globals.css */
+@import 'swiper/css';
+@import 'swiper/css/pagination';
+
+.swiper-pagination-bullet {
+  @apply bg-blue-500 opacity-70 w-2 h-2 rounded-full transition-all duration-300;
+}
+
+.swiper-pagination-bullet-active {
+  @apply bg-blue-600 opacity-100 scale-125;
+}
+
+.swiper-pagination-bullet-active-next,
+.swiper-pagination-bullet-active-prev {
+  @apply bg-blue-500 opacity-85 scale-110;
+}
+
+/* Your 3D slider styles */
+.three-layer-swiper .swiper-slide {
+  @apply transition-all duration-700 ease-out;
+}
+
+.three-layer-swiper .swiper-slide-active {
+  transform: scale(1) translateZ(0) !important;
+}
+
+.three-layer-swiper .swiper-slide-prev,
+.three-layer-swiper .swiper-slide-next {
+  transform: scale(0.9) translateZ(-50px) !important;
+}
+
+.three-layer-swiper .swiper-slide:not(.swiper-slide-active):not(.swiper-slide-prev):not(.swiper-slide-next) {
+  transform: scale(0.85) translateZ(-100px) !important;
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+/* 
+
+ @media print {
+  body {
+    margin: 0;
+    padding: 0;
+  }
+
+  @page {
+    size: A4 portrait;
+    size: A4 landscape;
+    margin: 10mm;
+  }
+
+  html, body {
+    width: 1123px;
+    height: 794px;
+    background: white;
+  }
+
+
+
+  .print-page {
+  width: 1123px;
+  height: 794px;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(2, auto);
+  gap: 10px;
+  padding: 20px;
+  box-sizing: border-box;
+
+}
+  .print-page-landscape {
+  width: 794px;
+  height: 1123px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(5, auto);
+  gap: 10px;
+  padding: 20px;
+  box-sizing: border-box;
+
+}
+
+.print-page:not(:last-child) {
+  page-break-after: always;
+}
+
+  .student-card {
+    height: 325px !important;  
+    width: 204px !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .student-card-landscape {
+    width: 325px !important;
+    height: 204px !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  button, .print-hidden {
+    display: none !important;
+  }
+} */
+/* :root {
+    --orientation: portrait;
+     --orientation: landscape;
+}
+   
+@media print {
+    @page {
+        size: A4 var(--orientation);
+    }
+
+
+} */
+     /* .print-page-landscape {
+  width: 794px;
+  height: 1123px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(5, auto);
+  gap: 10px;
+  padding: 20px;
+  box-sizing: border-box;
+
+} */
